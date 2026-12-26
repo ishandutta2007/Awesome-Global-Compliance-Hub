@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Deel Compliance Hub](https://deel.com)**  
-
-  AI-powered global workforce compliance center monitoring labor law updates, worker misclassification risks, minimum wage changes, and statutory alerts across 150+ countries.
-
-
-
-- **[SixFifty](https://sixfifty.com)**  
-
-  Automated employment and privacy legal compliance platform generating state- and country-specific employee handbooks, workplace policies, and GDPR/CCPA documentation.
-
-
-
-- **[Vanta](https://vanta.com)**  
-
-  Automated trust management and continuous compliance platform streamlining SOC 2, ISO 27001, GDPR, HIPAA, and AI governance audits with live infrastructure integrations.
-
-
-
-- **[Drata](https://drata.com)**  
-
-  Continuous security and compliance automation platform offering real-time control monitoring, automated evidence collection, vendor risk management, and audit readiness workflows.
-
-
-
-- **[OneTrust](https://onetrust.com)**  
-
-  Enterprise trust intelligence platform unifying global data privacy management (GDPR/DPDP/CCPA), consent orchestration, third-party risk, and AI governance.
-
-
-
-- **[Mineral](https://trustmineral.com)**  
-
-  HR and workplace compliance platform providing personalized state-by-state labor law alerts, automated handbook builders, OSHA logs, and live HR advisor support.
-
-
-
-- **[Rippling Compliance 360](https://rippling.com)**  
-
-  Integrated workforce compliance suite automating federal, state, and international labor posters, tax registrations, mandatory trainings, and policy enforcement.
-
-
-
-- **[NAVEX (NAVEX One)](https://navex.com)**  
-
-  Enterprise governance, risk, and compliance (GRC) platform featuring ethics whistleblowing hotlines, policy management, third-party due diligence, and regulatory compliance training.
-
-
-
-- **[Secureframe](https://secureframe.com)**  
-
-  End-to-end compliance automation platform utilizing AI remediation to accelerate SOC 2, ISO 27001, PCI DSS, FedRAMP, and NIST framework certifications.
-
-
-
-- **[Thoropass](https://thoropass.com)**  
-
-  Closed-loop compliance and audit platform combining automated evidence collection, continuous control monitoring, and in-house certified auditor execution.
+| Platform | Description | Starting Price | Free Tier / Trial Limits |
+| :--- | :--- | :--- | :--- |
+| **[Deel Compliance Hub](https://deel.com)** | AI-powered global workforce compliance center monitoring labor law updates, worker misclassification risks, minimum wage changes, and statutory alerts across 150+ countries. | **$5/user/month** (advanced HRIS); **$49/contractor/month** (Contractor Management); **$599/employee/month** (EOR) | **Free forever (Deel HRIS):** up to 200 people (no free trial for paid tiers; demo only) |
+| **[SixFifty](https://sixfifty.com)** | Automated employment and privacy legal compliance platform generating state- and country-specific employee handbooks, workplace policies, and GDPR/CCPA documentation. | **~$1,200/year** (baseline); typical contracts **$4,500–$10,000/year** | **No free tier or self-serve trial** (live demo only; occasional 3-month free promo on annual plans) |
+| **[Vanta](https://vanta.com)** | Automated trust management and continuous compliance platform streamlining SOC 2, ISO 27001, GDPR, HIPAA, and AI governance audits with live infrastructure integrations. | **~$10,000–$15,000/year** (entry startup package for SOC 2 / ISO 27001) | **No free tier or free trial** (sales demo only) |
+| **[Drata](https://drata.com)** | Continuous security and compliance automation platform offering real-time control monitoring, automated evidence collection, vendor risk management, and audit readiness workflows. | **~$7,500–$15,000/year** (Essential/Foundation entry tier) | **No free tier or self-serve trial** (sales demo only) |
+| **[OneTrust](https://onetrust.com)** | Enterprise trust intelligence platform unifying global data privacy management (GDPR/DPDP/CCPA), consent orchestration, third-party risk, and AI governance. | **~$10,000/year** (baseline entry deployment) | **No free tier or self-serve trial** (custom demo/POC via sales only) |
+| **[Mineral](https://trustmineral.com)** | HR and workplace compliance platform providing personalized state-by-state labor law alerts, automated handbook builders, OSHA logs, and live HR advisor support. | **Custom quote** (varies by employee count and modules; no public list price) | **No free tier or free trial** (sales demo only) |
+| **[Rippling Compliance 360](https://rippling.com)** | Integrated workforce compliance suite automating federal, state, and international labor posters, tax registrations, mandatory trainings, and policy enforcement. | **$8/user/month** + **~$40/month** base platform fee | **No free tier or trial for HR/Compliance** (14-day trial for standalone IT/Device management; 6 months free for eligible VC-backed startups) |
+| **[NAVEX (NAVEX One)](https://navex.com)** | Enterprise governance, risk, and compliance (GRC) platform featuring ethics whistleblowing hotlines, policy management, third-party due diligence, and regulatory compliance training. | **Custom quote** (varies by headcount, regions, and bundled modules; no public list price) | **No free tier or free trial** (personalized sales demo only) |
+| **[Secureframe](https://secureframe.com)** | End-to-end compliance automation platform utilizing AI remediation to accelerate SOC 2, ISO 27001, PCI DSS, FedRAMP, and NIST framework certifications. | **$7,500/year** (Fundamentals entry tier) | **No free tier or free trial** (sales demo only) |
+| **[Thoropass](https://thoropass.com)** | Closed-loop compliance and audit platform combining automated evidence collection, continuous control monitoring, and in-house certified auditor execution. | **$8,700/year** (base platform) + **$5,800/year** (SOC 2 audit; ~$14,500/year combined) | **No free tier or full-suite trial** (14-day free trial available for standalone DDQ automation tool) |
 
 
 
