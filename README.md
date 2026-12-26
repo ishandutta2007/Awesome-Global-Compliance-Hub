@@ -8,6 +8,7 @@
   <a href="https://github.com/ishandutta2007/Awesome-Global-Compliance-Hub/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Global-Compliance-Hub?style=social" alt="GitHub Stars"/></a>
   <img src="https://img.shields.io/badge/GRC-SOC2%20%7C%20ISO27001%20%7C%20GDPR%20%7C%20EU%20AI%20Act-0ea5e9?style=flat-square" alt="Compliance Frameworks"/>
   <img src="https://img.shields.io/badge/Updated-December%202026-10b981?style=flat-square" alt="Last Updated"/>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta200?label=Follow" /></a>
 </p>
 
 # 🛡️ Awesome Global Compliance Hub
@@ -126,6 +127,18 @@ This repository tracks the leading **SaaS compliance platforms** and **open-sour
 1. Fork the repository.
 2. Add or update entries in `README.md` (follow the existing table/list format and keep descriptions factual).
 3. Open a Pull Request!
+
+## Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Global-Compliance-Hub&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Global-Compliance-Hub&type=date&legend=top-left)
+
+## 💖 Support
+
+Thank you for exploring **Awesome Global Compliance Hub**! If you found this directory helpful, please consider:
+- ⭐ **Starring** this repository
+- 🍴 **Forking** and contributing new tools or updates
+- 📢 **Sharing** it with your compliance, security, and legal ops teams
+- ☕ **[Buy me a coffee / Sponsor on GitHub](https://github.com/sponsors/ishandutta2007)**
 
 ## ⚖️ Disclaimer
 
