@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="100%" height="300">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1120"/>
+      <stop offset="50%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#1e1b4b"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#c084fc"/>
+    </linearGradient>
+    <radialGradient id="orb1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orb2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#ffffff" stroke-opacity="0.04" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="300" rx="16" fill="url(#bgGrad)"/>
+  <rect width="1200" height="300" rx="16" fill="url(#grid)"/>
+
+  <!-- Animated Background Orbs -->
+  <circle cx="220" cy="150" r="180" fill="url(#orb1)">
+    <animate attributeName="cx" values="220;280;220" dur="10s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="150;120;150" dur="8s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="980" cy="160" r="200" fill="url(#orb2)">
+    <animate attributeName="cx" values="980;920;980" dur="12s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="160;190;160" dur="9s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Subtle Animated Data Flow Lines (Background) -->
+  <g stroke="url(#accentGrad)" stroke-width="1.5" fill="none" opacity="0.35">
+    <path d="M 40 250 Q 300 210 600 250 T 1160 240" stroke-dasharray="8 8">
+      <animate attributeName="stroke-dashoffset" from="0" to="-32" dur="3s" repeatCount="indefinite"/>
+    </path>
+    <path d="M 40 50 Q 350 90 650 50 T 1160 60" stroke-dasharray="6 10">
+      <animate attributeName="stroke-dashoffset" from="0" to="32" dur="4s" repeatCount="indefinite"/>
+    </path>
+  </g>
+
+  <!-- Top-Right Animated Compliance Shield Icon -->
+  <g transform="translate(1060, 48)" opacity="0.85">
+    <path d="M40 0 L80 16 V46 C80 72 62 94 40 102 C18 94 0 72 0 46 V16 Z" fill="#1e293b" stroke="url(#accentGrad)" stroke-width="2.5"/>
+    <path d="M24 50 L36 62 L58 38" fill="none" stroke="#38bdf8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+      <animate attributeName="opacity" values="0.6;1;0.6" dur="2.5s" repeatCount="indefinite"/>
+    </path>
+  </g>
+
+  <!-- Foreground Title & Subtitle (Always Crisp & Unobstructed) -->
+  <g transform="translate(80, 118)">
+    <text x="0" y="0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="44" font-weight="800" fill="#f8fafc" letter-spacing="-0.5">
+      Awesome Global Compliance Hub
+    </text>
+    <rect x="0" y="18" width="140" height="4" rx="2" fill="url(#accentGrad)">
+      <animate attributeName="width" values="140;220;140" dur="5s" repeatCount="indefinite"/>
+    </rect>
+    <text x="0" y="54" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="19" font-weight="500" fill="#cbd5e1">
+      Continuous Regulatory Monitoring • Global Labor &amp; Privacy Laws • Multi-Framework GRC
+    </text>
+  </g>
+
+  <!-- Bottom Foreground Pills -->
+  <g transform="translate(80, 218)" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="600">
+    <rect x="0" y="0" width="96" height="28" rx="14" fill="#1e293b" stroke="#38bdf8" stroke-opacity="0.5"/>
+    <text x="48" y="18" text-anchor="middle" fill="#38bdf8">SOC 2 / ISO</text>
+
+    <rect x="110" y="0" width="112" height="28" rx="14" fill="#1e293b" stroke="#818cf8" stroke-opacity="0.5"/>
+    <text x="166" y="18" text-anchor="middle" fill="#818cf8">GDPR / HIPAA</text>
+
+    <rect x="236" y="0" width="106" height="28" rx="14" fill="#1e293b" stroke="#c084fc" stroke-opacity="0.5"/>
+    <text x="289" y="18" text-anchor="middle" fill="#c084fc">EU AI Act</text>
+
+    <rect x="356" y="0" width="144" height="28" rx="14" fill="#1e293b" stroke="#34d399" stroke-opacity="0.5"/>
+    <text x="428" y="18" text-anchor="middle" fill="#34d399">Compliance-as-Code</text>
+  </g>
+</svg>
