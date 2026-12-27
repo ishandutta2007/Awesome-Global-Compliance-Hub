@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
   <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-  <a href="https://github.com/ishandutta2007/Awesome-Global-Compliance-Hub/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Global-Compliance-Hub?style=social" alt="GitHub Stars"/></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Global-Compliance-Hub/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Global-Compliance-Hub?style=social" alt="GitHub_Stars"/></a>
   <img src="https://img.shields.io/badge/GRC-SOC2%20%7C%20ISO27001%20%7C%20GDPR%20%7C%20EU%20AI%20Act-0ea5e9?style=flat-square" alt="Compliance Frameworks"/>
   <img src="https://img.shields.io/badge/Updated-December%202026-10b981?style=flat-square" alt="Last Updated"/>
   <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta200?label=Follow" /></a>
@@ -57,63 +57,63 @@ This repository tracks the leading **SaaS compliance platforms** and **open-sour
 
 ## 🔓 Open-Source GitHub Projects
 
-*Sorted descending by **GitHub Stars**. Click any star badge to view the repository's stargazers.*
+*Sorted descending by **GitHub_Stars**. Click any Stars_Badge to view the repository's stargazers.*
 
-- **[Trivy (Aqua Security)](https://github.com/aquasecurity/trivy)** [![GitHub stars](https://img.shields.io/github/stars/aquasecurity/trivy?style=social&color=white)](https://github.com/aquasecurity/trivy/stargazers)  
+- **[Trivy (Aqua Security)](https://github.com/aquasecurity/trivy)** [![GitHub_Stars](https://img.shields.io/github/stars/aquasecurity/trivy?style=social&color=white)](https://github.com/aquasecurity/trivy/stargazers)  
   🔍 All-in-one open-source security & compliance scanner for containers, Kubernetes, IaC, and cloud environments with built-in CIS, NSA, and PCI DSS compliance checks.
 
-- **[Wazuh](https://github.com/wazuh/wazuh)** [![GitHub stars](https://img.shields.io/github/stars/wazuh/wazuh?style=social&color=white)](https://github.com/wazuh/wazuh/stargazers)  
+- **[Wazuh](https://github.com/wazuh/wazuh)** [![GitHub_Stars](https://img.shields.io/github/stars/wazuh/wazuh?style=social&color=white)](https://github.com/wazuh/wazuh/stargazers)  
   🛡️ Unified open-source XDR and SIEM platform with built-in regulatory compliance modules mapping real-time endpoint telemetry to GDPR, HIPAA, PCI DSS, and NIST 800-53.
 
-- **[Prowler](https://github.com/prowler-cloud/prowler)** [![GitHub stars](https://img.shields.io/github/stars/prowler-cloud/prowler?style=social&color=white)](https://github.com/prowler-cloud/prowler/stargazers)  
+- **[Prowler](https://github.com/prowler-cloud/prowler)** [![GitHub_Stars](https://img.shields.io/github/stars/prowler-cloud/prowler?style=social&color=white)](https://github.com/prowler-cloud/prowler/stargazers)  
   ☁️ Premier open-source cloud security and compliance posture tool featuring hundreds of automated checks mapped to CIS, SOC 2, ISO 27001, HIPAA, GDPR, and PCI DSS across AWS, Azure, GCP, and Kubernetes.
 
-- **[Open Policy Agent (OPA)](https://github.com/open-policy-agent/opa)** [![GitHub stars](https://img.shields.io/github/stars/open-policy-agent/opa?style=social&color=white)](https://github.com/open-policy-agent/opa/stargazers)  
+- **[Open Policy Agent (OPA)](https://github.com/open-policy-agent/opa)** [![GitHub_Stars](https://img.shields.io/github/stars/open-policy-agent/opa?style=social&color=white)](https://github.com/open-policy-agent/opa/stargazers)  
   📜 CNCF graduated general-purpose policy engine enabling unified, declarative policy-as-code enforcement across Kubernetes, microservices, CI/CD pipelines, and API gateways.
 
-- **[Kubescape](https://github.com/kubescape/kubescape)** [![GitHub stars](https://img.shields.io/github/stars/kubescape/kubescape?style=social&color=white)](https://github.com/kubescape/kubescape/stargazers)  
+- **[Kubescape](https://github.com/kubescape/kubescape)** [![GitHub_Stars](https://img.shields.io/github/stars/kubescape/kubescape?style=social&color=white)](https://github.com/kubescape/kubescape/stargazers)  
   ☸️ CNCF open-source Kubernetes security and compliance platform automating NSA-CISA, MITRE ATT&CK®, and CIS benchmark posture assessments.
 
-- **[Falco](https://github.com/falcosecurity/falco)** [![GitHub stars](https://img.shields.io/github/stars/falcosecurity/falco?style=social&color=white)](https://github.com/falcosecurity/falco/stargazers)  
+- **[Falco](https://github.com/falcosecurity/falco)** [![GitHub_Stars](https://img.shields.io/github/stars/falcosecurity/falco?style=social&color=white)](https://github.com/falcosecurity/falco/stargazers)  
   🦅 CNCF graduated cloud-native runtime security and compliance engine detecting anomalous kernel and container behavior in real time.
 
-- **[Checkov (Bridgecrew)](https://github.com/bridgecrewio/checkov)** [![GitHub stars](https://img.shields.io/github/stars/bridgecrewio/checkov?style=social&color=white)](https://github.com/bridgecrewio/checkov/stargazers)  
+- **[Checkov (Bridgecrew)](https://github.com/bridgecrewio/checkov)** [![GitHub_Stars](https://img.shields.io/github/stars/bridgecrewio/checkov?style=social&color=white)](https://github.com/bridgecrewio/checkov/stargazers)  
   🧱 Static code analysis tool for Infrastructure-as-Code (Terraform, CloudFormation, Kubernetes, Helm) enforcing compliance-as-code guardrails before deployment.
 
-- **[Kyverno](https://github.com/kyverno/kyverno)** [![GitHub stars](https://img.shields.io/github/stars/kyverno/kyverno?style=social&color=white)](https://github.com/kyverno/kyverno/stargazers)  
+- **[Kyverno](https://github.com/kyverno/kyverno)** [![GitHub_Stars](https://img.shields.io/github/stars/kyverno/kyverno?style=social&color=white)](https://github.com/kyverno/kyverno/stargazers)  
   ⚙️ Kubernetes-native policy engine for validating, mutating, and generating configurations to enforce continuous cluster compliance without learning a new language.
 
-- **[Steampipe (Turbot)](https://github.com/turbot/steampipe)** [![GitHub stars](https://img.shields.io/github/stars/turbot/steampipe?style=social&color=white)](https://github.com/turbot/steampipe/stargazers)  
+- **[Steampipe (Turbot)](https://github.com/turbot/steampipe)** [![GitHub_Stars](https://img.shields.io/github/stars/turbot/steampipe?style=social&color=white)](https://github.com/turbot/steampipe/stargazers)  
   📊 Open-source compliance-as-code SQL engine executing continuous regulatory posture checks across cloud providers, SaaS APIs, and code repositories.
 
-- **[Cloud Custodian](https://github.com/cloud-custodian/cloud-custodian)** [![GitHub stars](https://img.shields.io/github/stars/cloud-custodian/cloud-custodian?style=social&color=white)](https://github.com/cloud-custodian/cloud-custodian/stargazers)  
+- **[Cloud Custodian](https://github.com/cloud-custodian/cloud-custodian)** [![GitHub_Stars](https://img.shields.io/github/stars/cloud-custodian/cloud-custodian?style=social&color=white)](https://github.com/cloud-custodian/cloud-custodian/stargazers)  
   🧹 CNCF open-source rules engine for real-time cloud governance, security compliance enforcement, tag policies, and automated remediation across multi-cloud environments.
 
-- **[CISO Assistant (Intuitem)](https://github.com/intuitem/ciso-assistant-community)** [![GitHub stars](https://img.shields.io/github/stars/intuitem/ciso-assistant-community?style=social&color=white)](https://github.com/intuitem/ciso-assistant-community/stargazers)  
+- **[CISO Assistant (Intuitem)](https://github.com/intuitem/ciso-assistant-community)** [![GitHub_Stars](https://img.shields.io/github/stars/intuitem/ciso-assistant-community?style=social&color=white)](https://github.com/intuitem/ciso-assistant-community/stargazers)  
   🧭 All-in-one open-source GRC platform supporting 100+ global compliance frameworks (ISO 27001, SOC 2, NIST CSF, GDPR, NIS2, DORA), risk registers, and automated audit tracking.
 
-- **[Chef InSpec](https://github.com/inspec/inspec)** [![GitHub stars](https://img.shields.io/github/stars/inspec/inspec?style=social&color=white)](https://github.com/inspec/inspec/stargazers)  
+- **[Chef InSpec](https://github.com/inspec/inspec)** [![GitHub_Stars](https://img.shields.io/github/stars/inspec/inspec?style=social&color=white)](https://github.com/inspec/inspec/stargazers)  
   🧪 Open-source compliance and security testing framework expressing regulatory baselines as human-readable automated code audits for servers, containers, and cloud APIs.
 
-- **[OpenSCAP](https://github.com/OpenSCAP/openscap)** [![GitHub stars](https://img.shields.io/github/stars/OpenSCAP/openscap?style=social&color=white)](https://github.com/OpenSCAP/openscap/stargazers)  
+- **[OpenSCAP](https://github.com/OpenSCAP/openscap)** [![GitHub_Stars](https://img.shields.io/github/stars/OpenSCAP/openscap?style=social&color=white)](https://github.com/OpenSCAP/openscap/stargazers)  
   🏛️ NIST-certified open-source security compliance ecosystem automating vulnerability scanning and configuration auditing against SCAP, CIS, DISA STIG, and PCI DSS baselines.
 
-- **[GlobaLeaks](https://github.com/globaleaks/globaleaks-whistleblowing-software)** [![GitHub stars](https://img.shields.io/github/stars/globaleaks/globaleaks-whistleblowing-software?style=social&color=white)](https://github.com/globaleaks/globaleaks-whistleblowing-software/stargazers)  
+- **[GlobaLeaks](https://github.com/globaleaks/globaleaks-whistleblowing-software)** [![GitHub_Stars](https://img.shields.io/github/stars/globaleaks/globaleaks-whistleblowing-software?style=social&color=white)](https://github.com/globaleaks/globaleaks-whistleblowing-software/stargazers)  
   🕵️ Open-source, anonymous whistleblowing and ethics reporting platform enabling organizations to comply with the EU Whistleblower Protection Directive and corporate governance rules.
 
-- **[Klaro! Consent Manager](https://github.com/kiprotect/klaro)** [![GitHub stars](https://img.shields.io/github/stars/kiprotect/klaro?style=social&color=white)](https://github.com/kiprotect/klaro/stargazers)  
+- **[Klaro! Consent Manager](https://github.com/kiprotect/klaro)** [![GitHub_Stars](https://img.shields.io/github/stars/kiprotect/klaro?style=social&color=white)](https://github.com/kiprotect/klaro/stargazers)  
   🍪 Lightweight, open-source privacy and cookie consent management platform helping global websites comply with GDPR, ePrivacy, and regional data protection laws.
 
-- **[Fides (Ethyca)](https://github.com/ethyca/fides)** [![GitHub stars](https://img.shields.io/github/stars/ethyca/fides?style=social&color=white)](https://github.com/ethyca/fides/stargazers)  
+- **[Fides (Ethyca)](https://github.com/ethyca/fides)** [![GitHub_Stars](https://img.shields.io/github/stars/ethyca/fides?style=social&color=white)](https://github.com/ethyca/fides/stargazers)  
   🔒 Open-source privacy engineering platform automating data discovery, DSAR fulfillment, consent management, and GDPR/CCPA/DPDP data-flow mapping in code.
 
-- **[OpenControl & Compliance Masonry](https://github.com/opencontrol/compliance-masonry)** [![GitHub stars](https://img.shields.io/github/stars/opencontrol/compliance-masonry?style=social&color=white)](https://github.com/opencontrol/compliance-masonry/stargazers)  
+- **[OpenControl & Compliance Masonry](https://github.com/opencontrol/compliance-masonry)** [![GitHub_Stars](https://img.shields.io/github/stars/opencontrol/compliance-masonry?style=social&color=white)](https://github.com/opencontrol/compliance-masonry/stargazers)  
   🧱 Open-source compliance-as-code standard and CLI tool enabling organizations to author machine-readable YAML security controls and generate audit documentation automatically.
 
-- **[ComplianceTrestle (IBM)](https://github.com/oscal-compass/compliance-trestle)** [![GitHub stars](https://img.shields.io/github/stars/oscal-compass/compliance-trestle?style=social&color=white)](https://github.com/oscal-compass/compliance-trestle/stargazers)  
+- **[ComplianceTrestle (IBM)](https://github.com/oscal-compass/compliance-trestle)** [![GitHub_Stars](https://img.shields.io/github/stars/oscal-compass/compliance-trestle?style=social&color=white)](https://github.com/oscal-compass/compliance-trestle/stargazers)  
   📘 Open-source Python toolkit built on NIST OSCAL (Open Security Controls Assessment Language) for authoring, validating, and automating regulatory compliance artifacts in Git.
 
-- **[Monarc](https://github.com/monarc-project/MonarcAppFO)** [![GitHub stars](https://img.shields.io/github/stars/monarc-project/MonarcAppFO?style=social&color=white)](https://github.com/monarc-project/MonarcAppFO/stargazers)  
+- **[Monarc](https://github.com/monarc-project/MonarcAppFO)** [![GitHub_Stars](https://img.shields.io/github/stars/monarc-project/MonarcAppFO?style=social&color=white)](https://github.com/monarc-project/MonarcAppFO/stargazers)  
   📐 Open-source information security risk analysis and compliance management tool offering structured ISO 27005 / GDPR risk assessments and reusable control libraries.
 
 ---
